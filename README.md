@@ -207,7 +207,21 @@ docker run -p 8080:8080 -v twiggy-data:/app/data \
 - Set `LLM_API_KEY` (and optionally `LLM_MODEL`, `LLM_BASE_URL`) to switch Genie to an LLM; omit to use the built-in planner.
 - Health checks: `GET /health` (commerce), `GET /api/agent/health` (agent), `GET http://<internal>/health` for MCP.
 
-**GitHub:** the repository must be public for evaluation. This folder is a local working copy; create the public repository and push it (for example `git init && git add . && git commit -m "Twiggy Genie" && git remote add origin <url> && git push -u origin main`).
+### Live on Vercel
+
+| What | URL |
+|---|---|
+| Web app (Genie) | **https://twiggy-genie-sigma-rose.vercel.app** |
+| MCP endpoint (Streamable HTTP) | **https://twiggy-genie-sigma-rose.vercel.app/mcp** |
+| Commerce API / health | `https://twiggy-genie-sigma-rose.vercel.app/api/*`, `/health` |
+
+- `api/index.mjs` runs the whole stack in one Vercel Function: the commerce API, MCP server and agent listen on private loopback ports inside the function instance, and `vercel.json` routes `/mcp`, `/health` and `/api/*` to it. `apps/web/dist` is served as static files from the same project.
+- Get a test token on the live site: `curl -s -X POST https://twiggy-genie-sigma-rose.vercel.app/api/eval/token -H 'content-type: application/json' -d '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'`. Use it as `Authorization: Bearer <token>` for REST and MCP.
+- The live site uses the built-in offline planner (`AGENT_ENGINE=auto`, no `LLM_API_KEY` set). Set `LLM_API_KEY` in the Vercel project to switch Genie to an LLM.
+- On Vercel the SQLite file is `/tmp/twiggy.db`. That folder is writable but **ephemeral**: every cold start seeds a fresh demo database, so accounts, carts and orders do not survive cold starts. For lasting data, run the Docker image with a mounted volume or move the SQL in `services/commerce/store.js` to Postgres.
+- `api/index.mjs` was smoke-tested locally through a plain HTTP server before deploy (config, eval token, restaurants, SSE chat with tool calls, MCP initialize + tools/list + tool call, cart).
+
+**GitHub:** public repository — **https://github.com/itsprasoonverma-cpu/twiggy-genie**.
 
 ---
 
