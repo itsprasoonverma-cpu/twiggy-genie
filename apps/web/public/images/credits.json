@@ -1,0 +1,454 @@
+{
+  "mysore-masala-dosa": {
+    "slug": "mysore-masala-dosa",
+    "kind": "dish",
+    "name": "Mysore Masala Dosa",
+    "title": "rava Mysore masala dosa",
+    "creator": "arvindgrover",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/60167034@N00/11783041614",
+    "original_url": "https://live.staticflickr.com/7416/11783041614_22c3d2aac3_b.jpg"
+  },
+  "rava-upma": {
+    "slug": "rava-upma",
+    "kind": "dish",
+    "name": "Rava Upma",
+    "title": "Sanza / upma",
+    "creator": "spurekar",
+    "license": "by",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/63324741@N04/49712703693",
+    "original_url": "https://live.staticflickr.com/65535/49712703693_7326f27281_b.jpg"
+  },
+  "idli-sambar": {
+    "slug": "idli-sambar",
+    "kind": "dish",
+    "name": "Idli Sambar",
+    "title": "Idli Sambar Vada",
+    "creator": "Aleksandr Zykov",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/84292292@N00/8748153844",
+    "original_url": "https://live.staticflickr.com/8132/8748153844_b76175a5a4_b.jpg"
+  },
+  "medu-vada": {
+    "slug": "medu-vada",
+    "kind": "dish",
+    "name": "Medu Vada",
+    "title": "Idli and Medu Vada",
+    "creator": "OdetomyLife",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=40988782",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Idli_and_Medu_Vada.JPG"
+  },
+  "masala-dosa": {
+    "slug": "masala-dosa",
+    "kind": "dish",
+    "name": "Masala Dosa",
+    "title": "Paper Masala Dosa",
+    "creator": "SteveR-",
+    "license": "by",
+    "license_version": "2.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=19553364",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Paper_Masala_Dosa.jpg"
+  },
+  "lemon-rice": {
+    "slug": "lemon-rice",
+    "kind": "dish",
+    "name": "Lemon Rice",
+    "title": "Delish!",
+    "creator": "young shanahan",
+    "license": "by",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/14759783@N04/51078545061",
+    "original_url": "https://live.staticflickr.com/65535/51078545061_3ab916c311_b.jpg"
+  },
+  "veg-manchurian": {
+    "slug": "veg-manchurian",
+    "kind": "dish",
+    "name": "Veg Manchurian",
+    "title": "Veg manchurian Balls",
+    "creator": "Fatimahope",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=40927933",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Veg_manchurian_Balls.jpg"
+  },
+  "kung-pao-chicken": {
+    "slug": "kung-pao-chicken",
+    "kind": "dish",
+    "name": "Kung Pao Chicken",
+    "title": "Kung Pao Chicken - Jadeland Restaurant, Ottawa",
+    "creator": "C John Thompson",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/71266843@N03/6453176819",
+    "original_url": "https://live.staticflickr.com/7026/6453176819_c39e0e6e63_b.jpg"
+  },
+  "dish.schezwan-fried-rice": {
+    "slug": "schezwan-fried-rice",
+    "kind": "dish",
+    "name": "Schezwan Fried Rice",
+    "title": "Spicy Schezwan fried rice",
+    "creator": "Vinodbharani27",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=101648995",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Spicy_Schezwan_fried_rice.jpg"
+  },
+  "dish.veg-hakka-noodles": {
+    "slug": "veg-hakka-noodles",
+    "kind": "dish",
+    "name": "Veg Hakka Noodles",
+    "title": "Chow mein",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Chow_mein"
+  },
+  "dish.paneer-biryani": {
+    "slug": "paneer-biryani",
+    "kind": "dish",
+    "name": "Paneer Biryani",
+    "title": "Biryani",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Biryani"
+  },
+  "dish.egg-biryani": {
+    "slug": "egg-biryani",
+    "kind": "dish",
+    "name": "Egg Biryani",
+    "title": "Egg Biryani",
+    "creator": "Siya Bedi",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=40691395",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Egg_Biryani.JPG"
+  },
+  "dish.veg-dum-biryani": {
+    "slug": "veg-dum-biryani",
+    "kind": "dish",
+    "name": "Veg Dum Biryani",
+    "title": "Biryani",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Biryani"
+  },
+  "dish.mutton-biryani": {
+    "slug": "mutton-biryani",
+    "kind": "dish",
+    "name": "Mutton Biryani",
+    "title": "Awadhi mutton biryani",
+    "creator": "Faizhaider at English Wikipedia",
+    "license": "by-sa",
+    "license_version": "3.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=26264020",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Awadhi_mutton_biryani.jpg"
+  },
+  "dish.hyderabadi-chicken-biryani": {
+    "slug": "hyderabadi-chicken-biryani",
+    "kind": "dish",
+    "name": "Hyderabadi Chicken Biryani",
+    "title": "Hyderabadi biryani",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Hyderabadi_biryani"
+  },
+  "dish.vada-pav": {
+    "slug": "vada-pav",
+    "kind": "dish",
+    "name": "Vada Pav",
+    "title": "Vada pav",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Vada_pav"
+  },
+  "dish.pani-puri": {
+    "slug": "pani-puri",
+    "kind": "dish",
+    "name": "Pani Puri",
+    "title": "Panipuri",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Panipuri"
+  },
+  "dish.dabeli": {
+    "slug": "dabeli",
+    "kind": "dish",
+    "name": "Dabeli",
+    "title": "Dabeli",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Dabeli"
+  },
+  "dish.bhel-puri": {
+    "slug": "bhel-puri",
+    "kind": "dish",
+    "name": "Bhel Puri",
+    "title": "Bhel puri",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Bhel_puri"
+  },
+  "dish.chicken-kathi-roll": {
+    "slug": "chicken-kathi-roll",
+    "kind": "dish",
+    "name": "Chicken Kathi Roll",
+    "title": "Kathi roll",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Kathi_roll"
+  },
+  "dish.paneer-tikka-salad": {
+    "slug": "paneer-tikka-salad",
+    "kind": "dish",
+    "name": "Paneer Tikka Salad",
+    "title": "Paneer tikka",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Paneer_tikka"
+  },
+  "dish.grilled-chicken-bowl": {
+    "slug": "grilled-chicken-bowl",
+    "kind": "dish",
+    "name": "Grilled Chicken Bowl",
+    "title": "Chicken salad",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Chicken_salad"
+  },
+  "dish.rasmalai": {
+    "slug": "rasmalai",
+    "kind": "dish",
+    "name": "Rasmalai",
+    "title": "Ras malai",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Ras_malai"
+  },
+  "dish.peanut-chikki": {
+    "slug": "peanut-chikki",
+    "kind": "dish",
+    "name": "Peanut Chikki",
+    "title": "Chikki",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Chikki"
+  },
+  "dish.chocolate-brownie": {
+    "slug": "chocolate-brownie",
+    "kind": "dish",
+    "name": "Chocolate Brownie",
+    "title": "Chocolate brownie",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Chocolate_brownie"
+  },
+  "dish.jeera-rice": {
+    "slug": "jeera-rice",
+    "kind": "dish",
+    "name": "Jeera Rice",
+    "title": "Jeera bhaat",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Jeera_bhaat"
+  },
+  "dish.chole-bhature": {
+    "slug": "chole-bhature",
+    "kind": "dish",
+    "name": "Chole Bhature",
+    "title": "Chole bhature",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Chole_bhature"
+  },
+  "dish.aloo-paratha": {
+    "slug": "aloo-paratha",
+    "kind": "dish",
+    "name": "Aloo Paratha",
+    "title": "Paratha",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Paratha"
+  },
+  "dish.butter-chicken": {
+    "slug": "butter-chicken",
+    "kind": "dish",
+    "name": "Butter Chicken",
+    "title": "Butter chicken",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Butter_chicken"
+  },
+  "dish.paneer-butter-masala": {
+    "slug": "paneer-butter-masala",
+    "kind": "dish",
+    "name": "Paneer Butter Masala",
+    "title": "Shahi paneer",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Shahi_paneer"
+  },
+  "dish.chettinad-chicken": {
+    "slug": "chettinad-chicken",
+    "kind": "dish",
+    "name": "Chettinad Chicken",
+    "title": "Chicken Chettinad",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Chicken_Chettinad"
+  },
+  "dish.chilli-paneer": {
+    "slug": "chilli-paneer",
+    "kind": "dish",
+    "name": "Chilli Paneer",
+    "title": "Indian Style Chilly Paneer",
+    "creator": "Siddharthagandhi26",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=40720491",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Indian_Style_Chilly_Paneer.jpg"
+  },
+  "dish.egg-fried-rice": {
+    "slug": "egg-fried-rice",
+    "kind": "dish",
+    "name": "Egg Fried Rice",
+    "title": "Yangzhou fried rice",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Yangzhou_fried_rice"
+  },
+  "dish.sprouts-chaat": {
+    "slug": "sprouts-chaat",
+    "kind": "dish",
+    "name": "Sprouts Chaat",
+    "title": "Chaat",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Chaat"
+  },
+  "dish.quinoa-salad": {
+    "slug": "quinoa-salad",
+    "kind": "dish",
+    "name": "Quinoa Salad",
+    "title": "Tabbouleh",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Tabbouleh"
+  },
+  "dish.fruit-custard": {
+    "slug": "fruit-custard",
+    "kind": "dish",
+    "name": "Fruit Custard",
+    "title": "Custard",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Custard"
+  },
+  "dish.dal-makhani": {
+    "slug": "dal-makhani",
+    "kind": "dish",
+    "name": "Dal Makhani",
+    "title": "Dal Makhani",
+    "creator": "Charles Haynes",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=6206189",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Dal_Makhani.jpg"
+  },
+  "dish.rogan-josh": {
+    "slug": "rogan-josh",
+    "kind": "dish",
+    "name": "Rogan Josh",
+    "title": "Rogan josh",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Rogan_josh"
+  },
+  "dish.fish-fry": {
+    "slug": "fish-fry",
+    "kind": "dish",
+    "name": "Fish Fry",
+    "title": "Fish as food",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Fish_as_food"
+  },
+  "dish.prawn-curry": {
+    "slug": "prawn-curry",
+    "kind": "dish",
+    "name": "Prawn Curry",
+    "title": "Shrimp and prawn as food",
+    "creator": "see source",
+    "license": "see source (Wikimedia Commons)",
+    "source": "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food"
+  },
+  "dish.pav-bhaji": {
+    "slug": "pav-bhaji",
+    "kind": "dish",
+    "name": "Pav Bhaji",
+    "title": "Pav Bhaji (Spicy mashed vegetables)",
+    "creator": "rovingI",
+    "license": "by",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/70522326@N00/506322127",
+    "original_url": "https://live.staticflickr.com/212/506322127_ac5124b4dd_b.jpg"
+  },
+  "dish.millet-khichdi": {
+    "slug": "millet-khichdi",
+    "kind": "dish",
+    "name": "Millet Khichdi",
+    "title": "Shahjahani Khichdi",
+    "creator": "Devika_smile",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/75531279@N05/9307081572",
+    "original_url": "https://live.staticflickr.com/7364/9307081572_19fbc490f2_b.jpg"
+  },
+  "dish.gulab-jamun": {
+    "slug": "gulab-jamun",
+    "kind": "dish",
+    "name": "Gulab Jamun",
+    "title": "Bowl of Gulab Jamun",
+    "creator": "Ali A. Fazal",
+    "license": "by-sa",
+    "license_version": "3.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=21750457",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bowl_of_Gulab_Jamun.JPG"
+  },
+  "dish.kadai-paneer": {
+    "slug": "kadai-paneer",
+    "kind": "dish",
+    "name": "Kadai Paneer",
+    "title": "Kadai Paneer Recipe From Indian Cuisine By Sameer Goyal",
+    "creator": "Sameer Goyal Jaipur",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/104309165@N05/26520709043",
+    "original_url": "https://live.staticflickr.com/7531/26520709043_6abd79327c_b.jpg"
+  },
+  "dish.veg-thali": {
+    "slug": "veg-thali",
+    "kind": "dish",
+    "name": "Veg Thali",
+    "title": "Special Veg. Meal Rs.45 (Thali)",
+    "creator": "kawanet",
+    "license": "by",
+    "license_version": "2.0",
+    "source": "https://www.flickr.com/photos/50902562@N00/3164588757",
+    "original_url": "https://live.staticflickr.com/3115/3164588757_bb96f6a9ab_b.jpg"
+  },
+  "dish.crab-masala": {
+    "slug": "crab-masala",
+    "kind": "dish",
+    "name": "Crab Masala",
+    "title": "File:Crab Masala Curry.jpg",
+    "creator": "Sunshinegal10",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=40964099",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Crab_Masala_Curry.jpg"
+  }
+}

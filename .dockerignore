@@ -1,0 +1,11 @@
+node_modules
+apps/web/node_modules
+apps/web/dist
+data/twiggy.db
+data/twiggy.db-wal
+data/twiggy.db-shm
+data/test-*.db
+data/eval-results.json
+.env
+.git
+*.log
